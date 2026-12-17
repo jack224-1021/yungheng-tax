@@ -1,0 +1,3 @@
+﻿User-agent: *
+Allow: /
+Sitemap: https://jack224-1021.github.io/yungheng-tax/sitemap.xml
