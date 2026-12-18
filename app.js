@@ -17,7 +17,7 @@
   }
 
   // 捲動時更新上方導覽列亮起狀態
-  const sections = ["home", "about", "services", "faq", "contact"]
+  const sections = ["home", "about", "services", "knowledge", "faq", "contact"]
     .map((id) => document.getElementById(id))
     .filter(Boolean);
   const navLinks = Array.from(document.querySelectorAll(".main-nav .nav-link"));
